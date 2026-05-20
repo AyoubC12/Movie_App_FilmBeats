@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="12dp"
+    android:background="@color/background_dark">
+
+    <ImageView
+        android:id="@+id/ivEpisodeStill"
+        android:layout_width="100dp"
+        android:layout_height="60dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:background="@color/surface_dark"/>
+
+    <TextView
+        android:id="@+id/tvEpisodeCode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:textColor="@color/primary_gold"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/ivEpisodeStill"
+        app:layout_constraintTop_toTopOf="@id/ivEpisodeStill" />
+
+    <TextView
+        android:id="@+id/tvEpisodeName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/tvEpisodeCode"
+        app:layout_constraintTop_toBottomOf="@id/tvEpisodeCode" />
+
+    <com.example.movie_app_filmbeat_charif.RatingStarsView
+        android:id="@+id/episodeTmdbRating"
+        android:layout_width="80dp"
+        android:layout_height="16dp"
+        android:layout_marginTop="4dp"
+        app:layout_constraintStart_toStartOf="@id/tvEpisodeName"
+        app:layout_constraintTop_toBottomOf="@id/tvEpisodeName" />
+
+    <TextView
+        android:id="@+id/tvRateEpisodeLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Votre note :"
+        android:textColor="@color/text_secondary"
+        android:textSize="10sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivEpisodeStill" />
+
+    <com.example.movie_app_filmbeat_charif.RatingStarsView
+        android:id="@+id/episodeUserRating"
+        android:layout_width="120dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="8dp"
+        app:layout_constraintBottom_toBottomOf="@id/tvRateEpisodeLabel"
+        app:layout_constraintStart_toEndOf="@id/tvRateEpisodeLabel"
+        app:layout_constraintTop_toTopOf="@id/tvRateEpisodeLabel" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="12dp"
+        android:background="#1AFFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/episodeUserRating" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

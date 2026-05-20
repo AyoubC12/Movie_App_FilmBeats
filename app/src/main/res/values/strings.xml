@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">FilmBeats</string>
+    <string name="login">Se connecter</string>
+    <string name="email">Email</string>
+    <string name="password">Mot de passe</string>
+    <string name="forgot_password">Mot de passe oublié ?</string>
+    <string name="sign_up">S\'inscrire</string>
+    <string name="dont_have_account">Pas encore de compte ? S\'inscrire</string>
+    <string name="create_account">Créer mon compte</string>
+    <string name="full_name">Nom complet</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+    <string name="already_have_account">Déjà un compte ? Se connecter</string>
+    <string name="reset_password">Réinitialiser le mot de passe</string>
+    <string name="reset_password_instruction">Entrez votre adresse email et nous vous enverrons un lien pour réinitialiser votre mot de passe.</string>
+    <string name="send_reset_link">Envoyer le lien</string>
+    <string name="premium_cinema_experience">Expérience Cinéma Premium</string>
+
+    <string name="error_email_required">L\'email est requis</string>
+    <string name="error_invalid_email">Veuillez entrer un email valide</string>
+    <string name="error_password_required">Le mot de passe est requis</string>
+    <string name="error_password_short">Le mot de passe doit faire au moins 6 caractères</string>
+    <string name="error_passwords_dont_match">Les mots de passe ne correspondent pas</string>
+    <string name="error_name_required">Le nom est requis</string>
+</resources>
